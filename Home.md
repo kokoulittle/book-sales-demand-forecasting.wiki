@@ -3,7 +3,7 @@
 This wiki documents architecture, modeling decisions, reproducibility protocol, and roadmap for the `book-sales-demand-forecasting` repository.
 
 ## Quick Links
-- [[System Architecture][Architecture]]
+- [System Architecture][[Architecture]]
 - [Modeling Decision Log](Modeling-Decision-Log.md)
 - [Reproducibility Runbook](Reproducibility-Runbook.md)
 - [Results and Interpretation](Results-and-Interpretation.md)
