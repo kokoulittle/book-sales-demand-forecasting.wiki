@@ -6,5 +6,5 @@ This wiki documents architecture, modeling decisions, reproducibility protocol, 
 - [[Architecture]]
 - [[Modeling-Decision-Log]]
 - [[Reproducibility-Runbook]]
-- [Results-and-Interpretation]
+- [[Results-and-Interpretation]]
 - [[Roadmap]]
