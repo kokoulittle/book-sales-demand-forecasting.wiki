@@ -1,19 +1,19 @@
 
-**# System Architecture**
+# **System Architecture**
 
-**## Design Goals**
+## **Design Goals**
 - Deterministic preprocessing.
 - Clear boundaries between feature engineering, modeling, and evaluation.
 - Testable units with minimal runtime assumptions.
 
-**## Module Map**
+## **Module Map**
 - `src/data`: ingestion and schema contracts.
 - `src/features`: lag and calendar transformations.
 - `src/models`: forecasting baselines and lightweight supervised model.
 - `src/evaluation`: portfolio-relevant metrics.
 - `src/utils`: run-time reproducibility helpers.
 
-**## Execution Flow**
+## **Execution Flow**
 1. Load and validate data.
 2. Build supervised lagged frame.
 3. Split by horizon.
